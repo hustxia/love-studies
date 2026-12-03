@@ -1,6 +1,14 @@
-# 恋爱学：从心动到长久的底层逻辑
+<div align="center">
+<img src="https://cdn.jsdelivr.net/gh/hustxia/-Love-Studies-@master/assets/logo-128.png" alt="恋爱学 Logo" width="128">
+</div>
 
-**一本有理论依据、可操作、反操纵的中文恋爱 / 亲密关系方法论书。开源全文，可直接读。**
+<h1 align="center">恋爱学：从心动到长久的底层逻辑</h1>
+
+<p align="center">
+<img src="https://cdn.jsdelivr.net/gh/hustxia/-Love-Studies-@master/assets/social-preview.jpg" alt="恋爱学 · 从心动到长久的底层逻辑" width="720">
+</p>
+
+<p align="center"><b>一本有理论依据、可操作、反操纵的中文恋爱 / 亲密关系方法论书。开源全文，可直接读。</b></p>
 
 [![Stars](https://img.shields.io/github/stars/hustxia/-Love-Studies-?style=social)](https://github.com/hustxia/-Love-Studies-/stargazers)
 [![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey.svg)](LICENSE)
@@ -202,7 +210,7 @@ python3 tools/merge.py
 | [logo-128.png](assets/logo-128.png) | 128×128 小头像版 |
 | [social-preview.svg](assets/social-preview.svg) / [social-preview-rgb.png](assets/social-preview-rgb.png) / [social-preview.jpg](assets/social-preview.jpg) | 1280×640 社交预览图，**上传 Settings → Social preview 优先用 JPG**（兼容性最好） |
 
-> 注：README 里没有内嵌图片——GitHub 会把相对路径重定向到 `raw.githubusercontent.com`，该域名在部分网络环境下不可达，会显示破图。需要看图请点上面的链接。
+> 注：README 顶部的 logo 与头图走 jsDelivr CDN（`cdn.jsdelivr.net`），因为 GitHub 会把相对路径重定向到 `raw.githubusercontent.com`，该域名在国内网络环境下常不可达会显示破图。若 CDN 也临时抽风，可直接点上面的链接看原图。
 
 ## 说明与边界
 
