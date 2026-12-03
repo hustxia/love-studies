@@ -1,5 +1,7 @@
 # 恋爱学：从心动到长久的底层逻辑
 
+<img src="assets/banner.svg" alt="恋爱学：从心动到长久的底层逻辑" width="100%">
+
 **一本有理论依据、可操作、反操纵的中文恋爱 / 亲密关系方法论书。开源全文，可直接读。**
 
 [![Stars](https://img.shields.io/github/stars/hustxia/-Love-Studies-?style=social)](https://github.com/hustxia/-Love-Studies-/stargazers)

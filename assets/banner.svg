@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 420" width="1280" height="420" role="img" aria-label="恋爱学：从心动到长久的底层逻辑">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1b1430"/>
+      <stop offset="55%" stop-color="#2d1a3a"/>
+      <stop offset="100%" stop-color="#4a1e3c"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ff8fa3" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ffb3c1" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#ff8fa3" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.75" cy="0.2" r="0.7">
+      <stop offset="0%" stop-color="#ff5c8a" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#ff5c8a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1280" height="420" fill="url(#bg)"/>
+  <rect width="1280" height="420" fill="url(#glow)"/>
+
+  <g stroke="#ffffff" stroke-opacity="0.05">
+    <path d="M0 340 H1280" />
+    <path d="M0 380 H1280" />
+  </g>
+
+  <g font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif">
+    <text x="86" y="150" fill="#ffd6e0" font-size="26" letter-spacing="14">OPEN SOURCE BOOK</text>
+
+    <text x="82" y="248" fill="#ffffff" font-size="86" font-weight="700" letter-spacing="8">恋爱学</text>
+
+    <text x="86" y="306" fill="#f2c6d4" font-size="34" letter-spacing="3">从心动到长久的底层逻辑</text>
+
+    <rect x="86" y="330" width="420" height="2" fill="url(#line)"/>
+
+    <text x="86" y="372" fill="#e7b9c9" font-size="22" letter-spacing="2">案例 · 原理 · 方法 · 停止条件</text>
+
+    <text x="1194" y="120" fill="#ffffff" fill-opacity="0.92" font-size="30" font-weight="600" text-anchor="end">10 篇</text>
+    <text x="1194" y="196" fill="#ffffff" fill-opacity="0.92" font-size="30" font-weight="600" text-anchor="end">50 章</text>
+    <text x="1194" y="272" fill="#ffffff" fill-opacity="0.92" font-size="30" font-weight="600" text-anchor="end">7 附录</text>
+    <text x="1194" y="348" fill="#ffb3c1" font-size="30" font-weight="600" text-anchor="end">12 万字</text>
+  </g>
+</svg>
