@@ -1,11 +1,11 @@
 <div align="center">
-<img src="https://cdn.jsdelivr.net/gh/hustxia/-Love-Studies-@master/assets/logo-128.png" alt="恋爱学 Logo" width="128">
+<img src="https://cdn.jsdelivr.net/gh/hustxia/love-studies@master/assets/logo-128.png" alt="恋爱学 Logo" width="128">
 </div>
 
 <h1 align="center">恋爱学：从心动到长久的底层逻辑</h1>
 
 <p align="center">
-<img src="https://cdn.jsdelivr.net/gh/hustxia/-Love-Studies-@master/assets/social-preview.jpg" alt="恋爱学 · 从心动到长久的底层逻辑" width="720">
+<img src="https://cdn.jsdelivr.net/gh/hustxia/love-studies@master/assets/social-preview.jpg" alt="恋爱学 · 从心动到长久的底层逻辑" width="720">
 </p>
 
 <p align="center"><b>一本有理论依据、可操作、反操纵的中文恋爱 / 亲密关系方法论书。开源全文，可直接读。</b></p>
