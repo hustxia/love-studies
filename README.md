@@ -10,11 +10,11 @@
 
 <p align="center"><b>一本有理论依据、可操作、反操纵的中文恋爱 / 亲密关系方法论书。开源全文，可直接读。</b></p>
 
-[![Stars](https://img.shields.io/github/stars/hustxia/-Love-Studies-?style=social)](https://github.com/hustxia/-Love-Studies-/stargazers)
+[![Stars](https://img.shields.io/github/stars/hustxia/love-studies?style=social)](https://github.com/hustxia/love-studies/stargazers)
 [![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey.svg)](LICENSE)
 [![Chapters](https://img.shields.io/badge/Chapters-50-brightgreen)](目录.md)
 [![Words](https://img.shields.io/badge/Words-12万-blue)](恋爱学-全书.md)
-[![Last Commit](https://img.shields.io/github/last-commit/hustxia/-Love-Studies-)](https://github.com/hustxia/-Love-Studies-/commits)
+[![Last Commit](https://img.shields.io/github/last-commit/hustxia/love-studies)](https://github.com/hustxia/love-studies/commits)
 
 > **一句话**：把恋爱从"玄学 + 话术"里拽出来，拆成可以被理解、被练习、被验证的技能——**10 篇 · 50 章 · 7 个附录 · 约 12 万字**。
 
@@ -227,6 +227,6 @@ python3 tools/merge.py
 
 **如果这本书帮你少走了几步弯路，点一个 ⭐ Star 就是最好的回报** —— 它让更多在同样困境里的人搜到它。
 
-发现问题、想补充案例、或者某条建议在你这儿不管用，欢迎 [提 Issue](https://github.com/hustxia/-Love-Studies-/issues)。"这条建议我试过没用"这类反馈比夸奖有用得多。
+发现问题、想补充案例、或者某条建议在你这儿不管用，欢迎 [提 Issue](https://github.com/hustxia/love-studies/issues)。"这条建议我试过没用"这类反馈比夸奖有用得多。
 
 参与方式与写作规范见 [CONTRIBUTING.md](CONTRIBUTING.md)，版本记录见 [CHANGELOG.md](CHANGELOG.md)。
