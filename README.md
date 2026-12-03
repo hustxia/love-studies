@@ -10,6 +10,12 @@
 
 <p align="center"><b>一本有理论依据、可操作、反操纵的中文恋爱 / 亲密关系方法论书。开源全文，可直接读。</b></p>
 
+<p align="center">
+<a href="https://hustxia.github.io/love-studies/"><img src="https://img.shields.io/badge/📖_在线阅读-全文免费-b4472f?style=for-the-badge" alt="在线阅读"></a>
+<a href="https://github.com/hustxia/love-studies"><img src="https://img.shields.io/badge/★_Star-支持开源-2c2c2a?style=for-the-badge" alt="Star"></a>
+<a href="https://github.com/hustxia/love-studies/raw/master/docs/book.md"><img src="https://img.shields.io/badge/⬇_下载全书-Markdown-185fa5?style=for-the-badge" alt="下载全书"></a>
+</p>
+
 [![Stars](https://img.shields.io/github/stars/hustxia/love-studies?style=social)](https://github.com/hustxia/love-studies/stargazers)
 [![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey.svg)](LICENSE)
 [![Chapters](https://img.shields.io/badge/Chapters-50-brightgreen)](目录.md)
@@ -18,7 +24,8 @@
 
 > **一句话**：把恋爱从"玄学 + 话术"里拽出来，拆成可以被理解、被练习、被验证的技能——**10 篇 · 50 章 · 7 个附录 · 约 12 万字**。
 
-📖 **直接开读** → [恋爱学-全书.md](恋爱学-全书.md)（含完整目录，Markdown 全文）
+🌐 **在线阅读（推荐）** → [hustxia.github.io/love-studies](https://hustxia.github.io/love-studies/)（带目录导航、可搜索、支持深浅色）
+📖 **直接开读 Markdown** → [恋爱学-全书.md](恋爱学-全书.md)（含完整目录）
 📑 **先看目录** → [目录.md](目录.md)
 💬 **只想查具体问题** → [读者问答四十则](分篇/part7-读者问答.md)
 
