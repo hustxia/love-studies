@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640" width="1280" height="640" role="img" aria-label="恋爱学 GitHub 社交预览图">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#180f2a"/>
+      <stop offset="55%" stop-color="#2b1738"/>
+      <stop offset="100%" stop-color="#4b1d3b"/>
+    </linearGradient>
+    <linearGradient id="pageL" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fff5f7"/>
+      <stop offset="100%" stop-color="#ffcada"/>
+    </linearGradient>
+    <linearGradient id="pageR" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffe4ec"/>
+      <stop offset="100%" stop-color="#ff9dbb"/>
+    </linearGradient>
+    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+  </defs>
+
+  <rect width="1280" height="640" fill="url(#bg)"/>
+  <circle cx="300" cy="300" r="220" fill="#ff5c8a" opacity="0.14" filter="url(#soft)"/>
+
+  <circle cx="294" cy="296" r="178" fill="none" stroke="#ffd6e0" stroke-opacity="0.18" stroke-width="2"/>
+
+  <g transform="translate(-4 52) scale(1.15)">
+    <path d="M256 318 C 208 264 146 232 146 178 C 146 138 180 114 214 114 C 236 114 250 126 256 140 C 262 126 276 114 298 114 C 332 114 366 138 366 178 C 366 232 304 264 256 318 Z" fill="#ff8fac"/>
+    <path d="M256 140 C 250 126 236 114 214 114 C 180 114 146 138 146 178 C 146 232 208 264 256 318 Z" fill="url(#pageL)"/>
+    <path d="M256 140 C 262 126 276 114 298 114 C 332 114 366 138 366 178 C 366 232 304 264 256 318 Z" fill="url(#pageR)"/>
+    <path d="M256 318 C 208 264 146 232 146 178 C 146 138 180 114 214 114 C 236 114 250 126 256 140 C 262 126 276 114 298 114 C 332 114 366 138 366 178 C 366 232 304 264 256 318 Z" fill="none" stroke="#ffffff" stroke-opacity="0.55" stroke-width="2"/>
+    <path d="M256 140 L256 318" stroke="#e8467e" stroke-opacity="0.5" stroke-width="2"/>
+    <g stroke="#e8608c" stroke-opacity="0.5" stroke-width="3" stroke-linecap="round" fill="none">
+      <path d="M176 176 Q 208 166 238 182"/>
+      <path d="M174 200 Q 208 192 240 206"/>
+      <path d="M180 224 Q 212 218 240 230"/>
+      <path d="M274 182 Q 304 166 336 176"/>
+      <path d="M272 206 Q 304 192 338 200"/>
+      <path d="M272 230 Q 300 218 332 224"/>
+    </g>
+  </g>
+
+  <g font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif">
+    <text x="556" y="206" fill="#ffc7d8" font-family="Arial,Helvetica,sans-serif" font-size="26" letter-spacing="8">LOVE STUDIES</text>
+    <text x="548" y="312" fill="#ffffff" font-size="94" font-weight="700" letter-spacing="12">恋爱学</text>
+    <text x="556" y="380" fill="#f2c6d4" font-size="38" letter-spacing="3">从心动到长久的底层逻辑</text>
+    <rect x="556" y="414" width="560" height="2" fill="#ff8fa3" fill-opacity="0.55"/>
+    <text x="556" y="468" fill="#ffb3c1" font-size="28" letter-spacing="2">10 篇 · 50 章 · 7 附录 · 约 12 万字</text>
+    <text x="556" y="514" fill="#e7b9c9" font-size="22" letter-spacing="3">案例 · 原理 · 方法 · 停止条件</text>
+  </g>
+</svg>

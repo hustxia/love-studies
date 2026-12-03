@@ -190,6 +190,19 @@ python3 tools/merge.py
 
 脚本会按顺序合并七个分篇、重建目录、刷新头部字数，覆盖 `恋爱学-全书.md`。
 
+## Logo 与素材
+
+`assets/` 下是本项目的视觉素材，可自由用于非商业分享（署名本仓库）：
+
+| 文件 | 用途 |
+|---|---|
+| [logo.svg](assets/logo.svg) | 矢量 logo（心形书页 + 书名），无损放大 |
+| [logo.png](assets/logo.png) | 512×512 方形版，可作仓库头像 |
+| [logo-128.png](assets/logo-128.png) | 128×128 小头像版 |
+| [social-preview.svg](assets/social-preview.svg) / [social-preview.png](assets/social-preview.png) | 1280×640 社交预览图，可在 Settings → Social preview 手动上传 |
+
+> 注：README 里没有内嵌图片——GitHub 会把相对路径重定向到 `raw.githubusercontent.com`，该域名在部分网络环境下不可达，会显示破图。需要看图请点上面的链接。
+
 ## 说明与边界
 
 - 本书是**方法论读物，不是心理治疗**。涉及家暴、性侵、重度抑郁、自伤等内容，请优先寻求专业帮助（中国大陆心理援助热线 **12356**；紧急情况 **110 / 120**）。
