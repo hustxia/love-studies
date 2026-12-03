@@ -197,9 +197,10 @@ python3 tools/merge.py
 | 文件 | 用途 |
 |---|---|
 | [logo.svg](assets/logo.svg) | 矢量 logo（心形书页 + 书名），无损放大 |
-| [logo.png](assets/logo.png) | 512×512 方形版，可作仓库头像 |
+| [logo.png](assets/logo.png) | 512×512 圆角版（带透明角） |
+| [logo-square.png](assets/logo-square.png) / [logo-square.jpg](assets/logo-square.jpg) | 512×512 全出血方形版，**做仓库头像用这张** |
 | [logo-128.png](assets/logo-128.png) | 128×128 小头像版 |
-| [social-preview.svg](assets/social-preview.svg) / [social-preview.png](assets/social-preview.png) | 1280×640 社交预览图，可在 Settings → Social preview 手动上传 |
+| [social-preview.svg](assets/social-preview.svg) / [social-preview-rgb.png](assets/social-preview-rgb.png) / [social-preview.jpg](assets/social-preview.jpg) | 1280×640 社交预览图，**上传 Settings → Social preview 优先用 JPG**（兼容性最好） |
 
 > 注：README 里没有内嵌图片——GitHub 会把相对路径重定向到 `raw.githubusercontent.com`，该域名在部分网络环境下不可达，会显示破图。需要看图请点上面的链接。
 

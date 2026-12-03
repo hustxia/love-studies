@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="恋爱学 Logo：心形书页">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#180f2a"/>
+      <stop offset="55%" stop-color="#2b1738"/>
+      <stop offset="100%" stop-color="#4b1d3b"/>
+    </linearGradient>
+    <linearGradient id="heart" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffd1dc"/>
+      <stop offset="50%" stop-color="#ff8fac"/>
+      <stop offset="100%" stop-color="#ff5c8a"/>
+    </linearGradient>
+    <linearGradient id="pageL" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fff5f7"/>
+      <stop offset="100%" stop-color="#ffcada"/>
+    </linearGradient>
+    <linearGradient id="pageR" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffe4ec"/>
+      <stop offset="100%" stop-color="#ff9dbb"/>
+    </linearGradient>
+    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+  </defs>
+
+  <rect width="512" height="512" rx="0" fill="url(#bg)"/>
+
+  <circle cx="256" cy="204" r="140" fill="#ff5c8a" opacity="0.14" filter="url(#soft)"/>
+  <circle cx="256" cy="212" r="150" fill="none" stroke="#ffd6e0" stroke-opacity="0.18" stroke-width="2"/>
+  <circle cx="256" cy="212" r="166" fill="none" stroke="#ffd6e0" stroke-opacity="0.07" stroke-width="1"/>
+
+  <g fill="#ffd6e0">
+    <path d="M100 104 l3 9 9 3 -9 3 -3 9 -3 -9 -9 -3 9 -3z" opacity="0.85"/>
+    <path d="M412 120 l2.5 7 7 2.5 -7 2.5 -2.5 7 -2.5 -7 -7 -2.5 7 -2.5z" opacity="0.7"/>
+    <circle cx="398" cy="286" r="2.5" opacity="0.55"/>
+    <circle cx="116" cy="274" r="2" opacity="0.5"/>
+  </g>
+
+  <path d="M256 318 C 208 264 146 232 146 178 C 146 138 180 114 214 114 C 236 114 250 126 256 140 C 262 126 276 114 298 114 C 332 114 366 138 366 178 C 366 232 304 264 256 318 Z" fill="url(#heart)"/>
+  <path d="M256 140 C 250 126 236 114 214 114 C 180 114 146 138 146 178 C 146 232 208 264 256 318 Z" fill="url(#pageL)"/>
+  <path d="M256 140 C 262 126 276 114 298 114 C 332 114 366 138 366 178 C 366 232 304 264 256 318 Z" fill="url(#pageR)"/>
+  <path d="M256 318 C 208 264 146 232 146 178 C 146 138 180 114 214 114 C 236 114 250 126 256 140 C 262 126 276 114 298 114 C 332 114 366 138 366 178 C 366 232 304 264 256 318 Z" fill="none" stroke="#ffffff" stroke-opacity="0.5" stroke-width="2"/>
+  <path d="M256 140 L256 318" stroke="#e8467e" stroke-opacity="0.5" stroke-width="2"/>
+
+  <g stroke="#e8608c" stroke-opacity="0.5" stroke-width="3" stroke-linecap="round" fill="none">
+    <path d="M176 176 Q 208 166 238 182"/>
+    <path d="M174 200 Q 208 192 240 206"/>
+    <path d="M180 224 Q 212 218 240 230"/>
+    <path d="M274 182 Q 304 166 336 176"/>
+    <path d="M272 206 Q 304 192 338 200"/>
+    <path d="M272 230 Q 300 218 332 224"/>
+  </g>
+
+  <path d="M256 150 l4 11 11 4 -11 4 -4 11 -4 -11 -11 -4 11 -4z" fill="#ffffff" opacity="0.9"/>
+
+  <text x="256" y="394" text-anchor="middle" fill="#ffffff" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="58" font-weight="700" letter-spacing="10">恋爱学</text>
+  <text x="256" y="432" text-anchor="middle" fill="#ffc7d8" font-family="Arial,Helvetica,sans-serif" font-size="15" letter-spacing="6">LOVE STUDIES</text>
+</svg>
